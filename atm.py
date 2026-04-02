@@ -15,7 +15,7 @@ class Atm:
                 print('Wrong input!!! -- Number only allowed')
                 continue
 
-            with open(r'D:\Data Analytics\Project\ATM_system\user_data', 'r') as f:
+            with open('user_data.txt', 'r') as f:
                 for i in f:
                     data=(i.strip('\n').split(','))
                     name=data[0]
@@ -125,7 +125,7 @@ class Atm:
             print('No transaction found')
 
 #Method call
-atm = Atm("Manas", 12345, 1000)
+atm = Atm("Neha", 11223, 2000)
 
 if atm.authentication():
     atm.menu()

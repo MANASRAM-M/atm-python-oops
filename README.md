@@ -42,7 +42,16 @@ python atm.py
 ## Sample User Data
 Rahul,67890,1111
 
+## Sample Output
 
+Enter pin: 4321  
+Welcome Manas  
+
+1. Check Balance  
+2. Deposit  
+3. Withdraw  
+4. Transaction History  
+5. Exit  
 
 ---
 
